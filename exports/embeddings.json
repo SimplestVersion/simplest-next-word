@@ -1,0 +1,485 @@
+{
+  "embed_dim": 32,
+  "vocab_size": 2000,
+  "probes": [
+    {
+      "word": "holmes",
+      "neighbors": [
+        {
+          "word": "he",
+          "cosine": 0.7417
+        },
+        {
+          "word": "wilson",
+          "cosine": 0.7305
+        },
+        {
+          "word": "companion",
+          "cosine": 0.6996
+        },
+        {
+          "word": "mantelpiece",
+          "cosine": 0.6938
+        },
+        {
+          "word": "she",
+          "cosine": 0.6471
+        }
+      ]
+    },
+    {
+      "word": "watson",
+      "neighbors": [
+        {
+          "word": "patient",
+          "cosine": 0.8785
+        },
+        {
+          "word": "madam",
+          "cosine": 0.7444
+        },
+        {
+          "word": "inquiry",
+          "cosine": 0.7299
+        },
+        {
+          "word": "contrary",
+          "cosine": 0.7195
+        },
+        {
+          "word": "sir",
+          "cosine": 0.7063
+        }
+      ]
+    },
+    {
+      "word": "she",
+      "neighbors": [
+        {
+          "word": "he",
+          "cosine": 0.8728
+        },
+        {
+          "word": "stark",
+          "cosine": 0.8599
+        },
+        {
+          "word": "quietly",
+          "cosine": 0.7255
+        },
+        {
+          "word": "frank",
+          "cosine": 0.7072
+        },
+        {
+          "word": "already",
+          "cosine": 0.6898
+        }
+      ]
+    },
+    {
+      "word": "opened",
+      "neighbors": [
+        {
+          "word": "approached",
+          "cosine": 0.8515
+        },
+        {
+          "word": "closed",
+          "cosine": 0.8052
+        },
+        {
+          "word": "closing",
+          "cosine": 0.7521
+        },
+        {
+          "word": "lit",
+          "cosine": 0.7492
+        },
+        {
+          "word": "noticed",
+          "cosine": 0.7361
+        }
+      ]
+    },
+    {
+      "word": "two",
+      "neighbors": [
+        {
+          "word": "three",
+          "cosine": 0.874
+        },
+        {
+          "word": "four",
+          "cosine": 0.8686
+        },
+        {
+          "word": "five",
+          "cosine": 0.8299
+        },
+        {
+          "word": "eight",
+          "cosine": 0.8173
+        },
+        {
+          "word": "several",
+          "cosine": 0.8173
+        }
+      ]
+    },
+    {
+      "word": "man",
+      "neighbors": [
+        {
+          "word": "child",
+          "cosine": 0.6782
+        },
+        {
+          "word": "woman",
+          "cosine": 0.6218
+        },
+        {
+          "word": "person",
+          "cosine": 0.6073
+        },
+        {
+          "word": "morning",
+          "cosine": 0.5834
+        },
+        {
+          "word": "gentleman",
+          "cosine": 0.5761
+        }
+      ]
+    },
+    {
+      "word": "black",
+      "neighbors": [
+        {
+          "word": "grey",
+          "cosine": 0.7339
+        },
+        {
+          "word": "thick",
+          "cosine": 0.7314
+        },
+        {
+          "word": "frock",
+          "cosine": 0.725
+        },
+        {
+          "word": "single",
+          "cosine": 0.7214
+        },
+        {
+          "word": "white",
+          "cosine": 0.69
+        }
+      ]
+    },
+    {
+      "word": "room",
+      "neighbors": [
+        {
+          "word": "panel",
+          "cosine": 0.6697
+        },
+        {
+          "word": "bed",
+          "cosine": 0.6179
+        },
+        {
+          "word": "lee",
+          "cosine": 0.5965
+        },
+        {
+          "word": "blinds",
+          "cosine": 0.583
+        },
+        {
+          "word": "road",
+          "cosine": 0.5786
+        }
+      ]
+    },
+    {
+      "word": "london",
+      "neighbors": [
+        {
+          "word": "street",
+          "cosine": 0.6672
+        },
+        {
+          "word": "accident",
+          "cosine": 0.5755
+        },
+        {
+          "word": "conduct",
+          "cosine": 0.5231
+        },
+        {
+          "word": "mother",
+          "cosine": 0.5152
+        },
+        {
+          "word": "below",
+          "cosine": 0.5081
+        }
+      ]
+    }
+  ],
+  "top_pairs_in_top500": [
+    {
+      "word_a": "may",
+      "word_b": "might",
+      "cosine": 0.9141
+    },
+    {
+      "word_a": "have",
+      "word_b": "has",
+      "cosine": 0.9111
+    },
+    {
+      "word_a": "had",
+      "word_b": "has",
+      "cosine": 0.8929
+    },
+    {
+      "word_a": "more",
+      "word_b": "less",
+      "cosine": 0.8885
+    },
+    {
+      "word_a": "must",
+      "word_b": "might",
+      "cosine": 0.8836
+    },
+    {
+      "word_a": "would",
+      "word_b": "should",
+      "cosine": 0.8763
+    },
+    {
+      "word_a": "two",
+      "word_b": "three",
+      "cosine": 0.874
+    },
+    {
+      "word_a": "he",
+      "word_b": "she",
+      "cosine": 0.8728
+    },
+    {
+      "word_a": "have",
+      "word_b": "had",
+      "cosine": 0.8701
+    },
+    {
+      "word_a": "two",
+      "word_b": "four",
+      "cosine": 0.8686
+    },
+    {
+      "word_a": "may",
+      "word_b": "shall",
+      "cosine": 0.8505
+    },
+    {
+      "word_a": "should",
+      "word_b": "might",
+      "cosine": 0.8505
+    },
+    {
+      "word_a": "should",
+      "word_b": "shall",
+      "cosine": 0.8477
+    },
+    {
+      "word_a": "shall",
+      "word_b": "might",
+      "cosine": 0.8472
+    },
+    {
+      "word_a": "my",
+      "word_b": "its",
+      "cosine": 0.8418
+    },
+    {
+      "word_a": "would",
+      "word_b": "shall",
+      "cosine": 0.8385
+    },
+    {
+      "word_a": "would",
+      "word_b": "might",
+      "cosine": 0.836
+    },
+    {
+      "word_a": "until",
+      "word_b": "because",
+      "cosine": 0.8357
+    },
+    {
+      "word_a": "laid",
+      "word_b": "keep",
+      "cosine": 0.8311
+    },
+    {
+      "word_a": "mrs",
+      "word_b": "neville",
+      "cosine": 0.83
+    }
+  ],
+  "pca_2d_map": [
+    {
+      "word": "two",
+      "group": "numbers",
+      "x": 0.7288,
+      "y": 0.2212
+    },
+    {
+      "word": "three",
+      "group": "numbers",
+      "x": 0.6166,
+      "y": 0.1762
+    },
+    {
+      "word": "four",
+      "group": "numbers",
+      "x": 0.5939,
+      "y": 0.1597
+    },
+    {
+      "word": "five",
+      "group": "numbers",
+      "x": 0.5842,
+      "y": 0.2838
+    },
+    {
+      "word": "few",
+      "group": "numbers",
+      "x": 0.5959,
+      "y": 0.1279
+    },
+    {
+      "word": "several",
+      "group": "numbers",
+      "x": 0.6357,
+      "y": 0.2483
+    },
+    {
+      "word": "he",
+      "group": "pronouns_people",
+      "x": -0.6714,
+      "y": 0.3404
+    },
+    {
+      "word": "she",
+      "group": "pronouns_people",
+      "x": -0.708,
+      "y": 0.3407
+    },
+    {
+      "word": "holmes",
+      "group": "pronouns_people",
+      "x": -0.5366,
+      "y": 0.3707
+    },
+    {
+      "word": "watson",
+      "group": "pronouns_people",
+      "x": -0.7025,
+      "y": 0.441
+    },
+    {
+      "word": "lestrade",
+      "group": "pronouns_people",
+      "x": -0.1736,
+      "y": 0.5636
+    },
+    {
+      "word": "man",
+      "group": "pronouns_people",
+      "x": -0.314,
+      "y": 0.243
+    },
+    {
+      "word": "woman",
+      "group": "pronouns_people",
+      "x": -0.675,
+      "y": 0.3973
+    },
+    {
+      "word": "opened",
+      "group": "door_actions",
+      "x": -0.2865,
+      "y": -0.6975
+    },
+    {
+      "word": "closed",
+      "group": "door_actions",
+      "x": -0.3731,
+      "y": -0.6319
+    },
+    {
+      "word": "walked",
+      "group": "door_actions",
+      "x": -0.2736,
+      "y": -0.3369
+    },
+    {
+      "word": "stepped",
+      "group": "door_actions",
+      "x": -0.1541,
+      "y": -0.385
+    },
+    {
+      "word": "looked",
+      "group": "door_actions",
+      "x": -0.1812,
+      "y": -0.4494
+    },
+    {
+      "word": "turned",
+      "group": "door_actions",
+      "x": -0.4417,
+      "y": -0.5684
+    },
+    {
+      "word": "black",
+      "group": "colors_size",
+      "x": 0.1906,
+      "y": -0.1266
+    },
+    {
+      "word": "white",
+      "group": "colors_size",
+      "x": 0.0445,
+      "y": -0.2134
+    },
+    {
+      "word": "red",
+      "group": "colors_size",
+      "x": 0.3658,
+      "y": -0.0568
+    },
+    {
+      "word": "small",
+      "group": "colors_size",
+      "x": 0.4135,
+      "y": -0.4562
+    },
+    {
+      "word": "large",
+      "group": "colors_size",
+      "x": 0.3897,
+      "y": -0.4009
+    },
+    {
+      "word": "long",
+      "group": "colors_size",
+      "x": 0.3318,
+      "y": 0.4095
+    }
+  ]
+}

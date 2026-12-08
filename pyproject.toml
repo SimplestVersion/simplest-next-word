@@ -1,0 +1,23 @@
+[project]
+name = "simplest-next-word"
+version = "0.1.0"
+description = "Three next-word predictors from scratch in pure NumPy (1-word table, 4-word table, and a tiny Bengio-style neural language model) on Sherlock Holmes."
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "marimo>=0.19.0",
+    "matplotlib>=3.9.0",
+    "numpy>=2.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.uv]
+default-groups = ["dev"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

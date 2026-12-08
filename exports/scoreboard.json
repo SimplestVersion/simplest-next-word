@@ -1,0 +1,156 @@
+{
+  "settings": {
+    "seed": 42,
+    "vocab_size": 2000,
+    "context_window": 4,
+    "laplace_alpha": 1.0,
+    "embed_dim": 32,
+    "hidden_dim": 128,
+    "epochs": 6,
+    "batch_size": 512,
+    "learning_rate": 0.008,
+    "min_learning_rate": 0.001,
+    "weight_decay": 0.0003,
+    "quick": false
+  },
+  "eval_split": {
+    "train_windows": 85378,
+    "test_windows": 19713,
+    "non_unk_test_windows": 17449
+  },
+  "v1_goldfish": {
+    "order": 1,
+    "num_examples": 19713,
+    "num_contexts_memorized": 2000,
+    "num_table_entries": 31003,
+    "single_continuation_contexts": 35,
+    "single_continuation_rate": 0.0175,
+    "context_miss_count": 0,
+    "context_miss_rate": 0.0,
+    "transition_miss_count": 4324,
+    "transition_miss_rate": 0.21934763861411252,
+    "raw_perplexity_is_infinite": true,
+    "laplace_alpha": 1.0,
+    "laplace_perplexity": 304.2133946116261,
+    "top1_accuracy": 0.17906964946989296,
+    "top5_accuracy": 0.38492365444123167,
+    "non_unk_examples": 17449,
+    "non_unk_laplace_perplexity": 388.3857032384997,
+    "non_unk_top1_accuracy": 0.11868875007163734,
+    "non_unk_top5_accuracy": 0.31554816894951,
+    "raw_word_context_miss_rate": 0.0486840103453522,
+    "raw_word_unique_contexts": 7273
+  },
+  "v2_parrot": {
+    "order": 4,
+    "num_examples": 19713,
+    "num_contexts_memorized": 80497,
+    "num_table_entries": 84303,
+    "single_continuation_contexts": 77958,
+    "single_continuation_rate": 0.9684584518677715,
+    "context_miss_count": 17689,
+    "context_miss_rate": 0.8973266372444579,
+    "transition_miss_count": 19268,
+    "transition_miss_rate": 0.9774260640186679,
+    "raw_perplexity_is_infinite": true,
+    "laplace_alpha": 1.0,
+    "laplace_perplexity": 1958.8822159329188,
+    "top1_accuracy": 0.01709531781058185,
+    "top5_accuracy": 0.021711560898899203,
+    "non_unk_examples": 17449,
+    "non_unk_laplace_perplexity": 1966.8541692369772,
+    "non_unk_top1_accuracy": 0.014155538999369591,
+    "non_unk_top5_accuracy": 0.01862570920969683,
+    "raw_word_context_miss_rate": 0.9557652310657941,
+    "raw_word_unique_contexts": 83098,
+    "raw_word_single_continuation_contexts": 81748,
+    "raw_word_single_continuation_rate": 0.9837541216395099
+  },
+  "v3_neural": {
+    "num_examples": 19713,
+    "context_miss_count": 0,
+    "context_miss_rate": 0.0,
+    "perplexity": 84.28159159614604,
+    "top1_accuracy": 0.18617156191345813,
+    "top5_accuracy": 0.4026784355501446,
+    "non_unk_examples": 17449,
+    "non_unk_perplexity": 112.1985828783295,
+    "non_unk_top1_accuracy": 0.13450627543125682,
+    "non_unk_top5_accuracy": 0.3403633446042753,
+    "num_parameters": 338512,
+    "train_seconds": 29.06,
+    "training_history": [
+      {
+        "epoch": 1,
+        "lr": 0.008,
+        "train_perplexity": 200.62,
+        "test_perplexity": 109.971,
+        "test_top1_accuracy": 0.17283,
+        "test_top5_accuracy": 0.36768,
+        "elapsed_seconds": 2.7
+      },
+      {
+        "epoch": 2,
+        "lr": 0.007531,
+        "train_perplexity": 115.218,
+        "test_perplexity": 97.565,
+        "test_top1_accuracy": 0.17968,
+        "test_top5_accuracy": 0.38655,
+        "elapsed_seconds": 8.16
+      },
+      {
+        "epoch": 3,
+        "lr": 0.00625,
+        "train_perplexity": 100.173,
+        "test_perplexity": 91.794,
+        "test_top1_accuracy": 0.18085,
+        "test_top5_accuracy": 0.394,
+        "elapsed_seconds": 13.91
+      },
+      {
+        "epoch": 4,
+        "lr": 0.0045,
+        "train_perplexity": 89.605,
+        "test_perplexity": 88.816,
+        "test_top1_accuracy": 0.18095,
+        "test_top5_accuracy": 0.3973,
+        "elapsed_seconds": 16.18
+      },
+      {
+        "epoch": 5,
+        "lr": 0.00275,
+        "train_perplexity": 80.674,
+        "test_perplexity": 86.045,
+        "test_top1_accuracy": 0.18404,
+        "test_top5_accuracy": 0.40116,
+        "elapsed_seconds": 22.65
+      },
+      {
+        "epoch": 6,
+        "lr": 0.001469,
+        "train_perplexity": 73.978,
+        "test_perplexity": 84.282,
+        "test_top1_accuracy": 0.18617,
+        "test_top5_accuracy": 0.40268,
+        "elapsed_seconds": 29.06
+      }
+    ]
+  },
+  "reference_interpolated_5gram": {
+    "weights": [
+      0.1,
+      0.35,
+      0.35,
+      0.15,
+      0.05
+    ],
+    "perplexity": 123.20043025694791,
+    "non_unk_perplexity": 168.14604012257743
+  },
+  "unseen_prompt_summary": {
+    "num_prompts": 10,
+    "v2_crash_count": 10,
+    "v3_crash_count": 0
+  },
+  "total_runtime_seconds": 31.63
+}

@@ -1,0 +1,124 @@
+{
+  "source": "The Adventures of Sherlock Holmes by Arthur Conan Doyle (Project Gutenberg #1661)",
+  "seed": 42,
+  "train_story_count": 10,
+  "test_story_count": 2,
+  "train_stories": [
+    {
+      "index": 1,
+      "title": "I. A SCANDAL IN BOHEMIA",
+      "words": 8599
+    },
+    {
+      "index": 2,
+      "title": "II. THE RED-HEADED LEAGUE",
+      "words": 9193
+    },
+    {
+      "index": 3,
+      "title": "III. A CASE OF IDENTITY",
+      "words": 7019
+    },
+    {
+      "index": 4,
+      "title": "IV. THE BOSCOMBE VALLEY MYSTERY",
+      "words": 9685
+    },
+    {
+      "index": 5,
+      "title": "V. THE FIVE ORANGE PIPS",
+      "words": 7368
+    },
+    {
+      "index": 6,
+      "title": "VI. THE MAN WITH THE TWISTED LIP",
+      "words": 9278
+    },
+    {
+      "index": 7,
+      "title": "VII. THE ADVENTURE OF THE BLUE CARBUNCLE",
+      "words": 7878
+    },
+    {
+      "index": 8,
+      "title": "VIII. THE ADVENTURE OF THE SPECKLED BAND",
+      "words": 9882
+    },
+    {
+      "index": 9,
+      "title": "IX. THE ADVENTURE OF THE ENGINEER\u2019S THUMB",
+      "words": 8345
+    },
+    {
+      "index": 10,
+      "title": "X. THE ADVENTURE OF THE NOBLE BACHELOR",
+      "words": 8171
+    }
+  ],
+  "test_stories": [
+    {
+      "index": 11,
+      "title": "XI. THE ADVENTURE OF THE BERYL CORONET",
+      "words": 9728
+    },
+    {
+      "index": 12,
+      "title": "XII. THE ADVENTURE OF THE COPPER BEECHES",
+      "words": 9993
+    }
+  ],
+  "train_total_words": 85418,
+  "train_unique_words": 7275,
+  "test_total_words": 19721,
+  "test_unique_words": 2897,
+  "vocab_size": 2000,
+  "vocab_known_words": 1999,
+  "train_vocab_coverage": 0.9047039265728535,
+  "test_vocab_coverage": 0.8851985193448608,
+  "context_window": 4,
+  "train_windows": 85378,
+  "test_windows": 19713,
+  "possible_4word_contexts_in_vocab": 16000000000000,
+  "raw_word_miss_curve": [
+    {
+      "context_words": 1,
+      "unique_train_contexts": 7273,
+      "single_continuation_contexts": 3568,
+      "single_continuation_rate": 0.49058160318988037,
+      "test_windows": 19719,
+      "test_hits": 18759,
+      "test_misses": 960,
+      "miss_rate": 0.0486840103453522
+    },
+    {
+      "context_words": 2,
+      "unique_train_contexts": 43561,
+      "single_continuation_contexts": 34476,
+      "single_continuation_rate": 0.7914418860907693,
+      "test_windows": 19717,
+      "test_hits": 11741,
+      "test_misses": 7976,
+      "miss_rate": 0.4045240148095552
+    },
+    {
+      "context_words": 3,
+      "unique_train_contexts": 74048,
+      "single_continuation_contexts": 68897,
+      "single_continuation_rate": 0.9304370138288678,
+      "test_windows": 19715,
+      "test_hits": 3923,
+      "test_misses": 15792,
+      "miss_rate": 0.801014455997971
+    },
+    {
+      "context_words": 4,
+      "unique_train_contexts": 83098,
+      "single_continuation_contexts": 81748,
+      "single_continuation_rate": 0.9837541216395099,
+      "test_windows": 19713,
+      "test_hits": 872,
+      "test_misses": 18841,
+      "miss_rate": 0.9557652310657941
+    }
+  ]
+}

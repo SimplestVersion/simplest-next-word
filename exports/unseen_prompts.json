@@ -1,0 +1,819 @@
+{
+  "num_prompts": 10,
+  "v2_crash_count": 10,
+  "v2_crash_rate": 1.0,
+  "v3_crash_count": 0,
+  "v3_crash_rate": 0.0,
+  "prompts": [
+    {
+      "prompt": "watson opened the red",
+      "all_words_in_vocab": true,
+      "v2_raw_match_count": 0,
+      "v2_vocab_match_count": 0,
+      "v2_crashed": true,
+      "v1_last_word": "red",
+      "v1_top5": [
+        {
+          "word": "headed",
+          "prob": 0.4
+        },
+        {
+          "word": "<unk>",
+          "prob": 0.15556
+        },
+        {
+          "word": "hair",
+          "prob": 0.08889
+        },
+        {
+          "word": "in",
+          "prob": 0.06667
+        },
+        {
+          "word": "head",
+          "prob": 0.06667
+        }
+      ],
+      "v3_crashed": false,
+      "v3_unk_prob": 0.03273,
+      "v3_top5_all": [
+        {
+          "word": "headed",
+          "prob": 0.36074
+        },
+        {
+          "word": "room",
+          "prob": 0.03481
+        },
+        {
+          "word": "<unk>",
+          "prob": 0.03273
+        },
+        {
+          "word": "head",
+          "prob": 0.01324
+        },
+        {
+          "word": "face",
+          "prob": 0.0069
+        }
+      ],
+      "v3_top5_words": [
+        {
+          "word": "headed",
+          "prob": 0.36074,
+          "prob_given_known": 0.37295
+        },
+        {
+          "word": "room",
+          "prob": 0.03481,
+          "prob_given_known": 0.03599
+        },
+        {
+          "word": "head",
+          "prob": 0.01324,
+          "prob_given_known": 0.01368
+        },
+        {
+          "word": "face",
+          "prob": 0.0069,
+          "prob_given_known": 0.00714
+        },
+        {
+          "word": "rooms",
+          "prob": 0.00678,
+          "prob_given_known": 0.00701
+        }
+      ]
+    },
+    {
+      "prompt": "holmes picked up the",
+      "all_words_in_vocab": true,
+      "v2_raw_match_count": 0,
+      "v2_vocab_match_count": 0,
+      "v2_crashed": true,
+      "v1_last_word": "the",
+      "v1_top5": [
+        {
+          "word": "<unk>",
+          "prob": 0.22253
+        },
+        {
+          "word": "door",
+          "prob": 0.01422
+        },
+        {
+          "word": "other",
+          "prob": 0.014
+        },
+        {
+          "word": "matter",
+          "prob": 0.014
+        },
+        {
+          "word": "same",
+          "prob": 0.01012
+        }
+      ],
+      "v3_crashed": false,
+      "v3_unk_prob": 0.15071,
+      "v3_top5_all": [
+        {
+          "word": "<unk>",
+          "prob": 0.15071
+        },
+        {
+          "word": "room",
+          "prob": 0.02853
+        },
+        {
+          "word": "door",
+          "prob": 0.02849
+        },
+        {
+          "word": "same",
+          "prob": 0.01136
+        },
+        {
+          "word": "house",
+          "prob": 0.01084
+        }
+      ],
+      "v3_top5_words": [
+        {
+          "word": "room",
+          "prob": 0.02853,
+          "prob_given_known": 0.0336
+        },
+        {
+          "word": "door",
+          "prob": 0.02849,
+          "prob_given_known": 0.03355
+        },
+        {
+          "word": "same",
+          "prob": 0.01136,
+          "prob_given_known": 0.01337
+        },
+        {
+          "word": "house",
+          "prob": 0.01084,
+          "prob_given_known": 0.01277
+        },
+        {
+          "word": "lamp",
+          "prob": 0.00883,
+          "prob_given_known": 0.01039
+        }
+      ]
+    },
+    {
+      "prompt": "a strange letter came",
+      "all_words_in_vocab": true,
+      "v2_raw_match_count": 0,
+      "v2_vocab_match_count": 0,
+      "v2_crashed": true,
+      "v1_last_word": "came",
+      "v1_top5": [
+        {
+          "word": "to",
+          "prob": 0.275
+        },
+        {
+          "word": "back",
+          "prob": 0.075
+        },
+        {
+          "word": "a",
+          "prob": 0.05
+        },
+        {
+          "word": "from",
+          "prob": 0.05
+        },
+        {
+          "word": "the",
+          "prob": 0.04167
+        }
+      ],
+      "v3_crashed": false,
+      "v3_unk_prob": 0.02148,
+      "v3_top5_all": [
+        {
+          "word": "to",
+          "prob": 0.14842
+        },
+        {
+          "word": "out",
+          "prob": 0.1013
+        },
+        {
+          "word": "from",
+          "prob": 0.08133
+        },
+        {
+          "word": "into",
+          "prob": 0.06997
+        },
+        {
+          "word": "up",
+          "prob": 0.05734
+        }
+      ],
+      "v3_top5_words": [
+        {
+          "word": "to",
+          "prob": 0.14842,
+          "prob_given_known": 0.15168
+        },
+        {
+          "word": "out",
+          "prob": 0.1013,
+          "prob_given_known": 0.10353
+        },
+        {
+          "word": "from",
+          "prob": 0.08133,
+          "prob_given_known": 0.08311
+        },
+        {
+          "word": "into",
+          "prob": 0.06997,
+          "prob_given_known": 0.07151
+        },
+        {
+          "word": "up",
+          "prob": 0.05734,
+          "prob_given_known": 0.0586
+        }
+      ]
+    },
+    {
+      "prompt": "the detective closed the",
+      "all_words_in_vocab": true,
+      "v2_raw_match_count": 0,
+      "v2_vocab_match_count": 0,
+      "v2_crashed": true,
+      "v1_last_word": "the",
+      "v1_top5": [
+        {
+          "word": "<unk>",
+          "prob": 0.22253
+        },
+        {
+          "word": "door",
+          "prob": 0.01422
+        },
+        {
+          "word": "other",
+          "prob": 0.014
+        },
+        {
+          "word": "matter",
+          "prob": 0.014
+        },
+        {
+          "word": "same",
+          "prob": 0.01012
+        }
+      ],
+      "v3_crashed": false,
+      "v3_unk_prob": 0.20532,
+      "v3_top5_all": [
+        {
+          "word": "<unk>",
+          "prob": 0.20532
+        },
+        {
+          "word": "door",
+          "prob": 0.04802
+        },
+        {
+          "word": "other",
+          "prob": 0.01466
+        },
+        {
+          "word": "same",
+          "prob": 0.01316
+        },
+        {
+          "word": "table",
+          "prob": 0.01296
+        }
+      ],
+      "v3_top5_words": [
+        {
+          "word": "door",
+          "prob": 0.04802,
+          "prob_given_known": 0.06043
+        },
+        {
+          "word": "other",
+          "prob": 0.01466,
+          "prob_given_known": 0.01845
+        },
+        {
+          "word": "same",
+          "prob": 0.01316,
+          "prob_given_known": 0.01655
+        },
+        {
+          "word": "table",
+          "prob": 0.01296,
+          "prob_given_known": 0.01631
+        },
+        {
+          "word": "first",
+          "prob": 0.0101,
+          "prob_given_known": 0.01271
+        }
+      ]
+    },
+    {
+      "prompt": "she looked across the",
+      "all_words_in_vocab": true,
+      "v2_raw_match_count": 0,
+      "v2_vocab_match_count": 0,
+      "v2_crashed": true,
+      "v1_last_word": "the",
+      "v1_top5": [
+        {
+          "word": "<unk>",
+          "prob": 0.22253
+        },
+        {
+          "word": "door",
+          "prob": 0.01422
+        },
+        {
+          "word": "other",
+          "prob": 0.014
+        },
+        {
+          "word": "matter",
+          "prob": 0.014
+        },
+        {
+          "word": "same",
+          "prob": 0.01012
+        }
+      ],
+      "v3_crashed": false,
+      "v3_unk_prob": 0.20989,
+      "v3_top5_all": [
+        {
+          "word": "<unk>",
+          "prob": 0.20989
+        },
+        {
+          "word": "door",
+          "prob": 0.0544
+        },
+        {
+          "word": "room",
+          "prob": 0.02955
+        },
+        {
+          "word": "table",
+          "prob": 0.01159
+        },
+        {
+          "word": "same",
+          "prob": 0.01078
+        }
+      ],
+      "v3_top5_words": [
+        {
+          "word": "door",
+          "prob": 0.0544,
+          "prob_given_known": 0.06886
+        },
+        {
+          "word": "room",
+          "prob": 0.02955,
+          "prob_given_known": 0.0374
+        },
+        {
+          "word": "table",
+          "prob": 0.01159,
+          "prob_given_known": 0.01467
+        },
+        {
+          "word": "same",
+          "prob": 0.01078,
+          "prob_given_known": 0.01365
+        },
+        {
+          "word": "lamp",
+          "prob": 0.00934,
+          "prob_given_known": 0.01182
+        }
+      ]
+    },
+    {
+      "prompt": "he walked into the",
+      "all_words_in_vocab": true,
+      "v2_raw_match_count": 0,
+      "v2_vocab_match_count": 0,
+      "v2_crashed": true,
+      "v1_last_word": "the",
+      "v1_top5": [
+        {
+          "word": "<unk>",
+          "prob": 0.22253
+        },
+        {
+          "word": "door",
+          "prob": 0.01422
+        },
+        {
+          "word": "other",
+          "prob": 0.014
+        },
+        {
+          "word": "matter",
+          "prob": 0.014
+        },
+        {
+          "word": "same",
+          "prob": 0.01012
+        }
+      ],
+      "v3_crashed": false,
+      "v3_unk_prob": 0.15308,
+      "v3_top5_all": [
+        {
+          "word": "<unk>",
+          "prob": 0.15308
+        },
+        {
+          "word": "room",
+          "prob": 0.15055
+        },
+        {
+          "word": "house",
+          "prob": 0.01782
+        },
+        {
+          "word": "door",
+          "prob": 0.01627
+        },
+        {
+          "word": "street",
+          "prob": 0.01616
+        }
+      ],
+      "v3_top5_words": [
+        {
+          "word": "room",
+          "prob": 0.15055,
+          "prob_given_known": 0.17776
+        },
+        {
+          "word": "house",
+          "prob": 0.01782,
+          "prob_given_known": 0.02104
+        },
+        {
+          "word": "door",
+          "prob": 0.01627,
+          "prob_given_known": 0.01921
+        },
+        {
+          "word": "street",
+          "prob": 0.01616,
+          "prob_given_known": 0.01908
+        },
+        {
+          "word": "chair",
+          "prob": 0.0132,
+          "prob_given_known": 0.01559
+        }
+      ]
+    },
+    {
+      "prompt": "my dear watson i",
+      "all_words_in_vocab": true,
+      "v2_raw_match_count": 0,
+      "v2_vocab_match_count": 0,
+      "v2_crashed": true,
+      "v1_last_word": "i",
+      "v1_top5": [
+        {
+          "word": "have",
+          "prob": 0.10337
+        },
+        {
+          "word": "am",
+          "prob": 0.06055
+        },
+        {
+          "word": "was",
+          "prob": 0.05796
+        },
+        {
+          "word": "had",
+          "prob": 0.0558
+        },
+        {
+          "word": "<unk>",
+          "prob": 0.0532
+        }
+      ],
+      "v3_crashed": false,
+      "v3_unk_prob": 0.03043,
+      "v3_top5_all": [
+        {
+          "word": "have",
+          "prob": 0.10211
+        },
+        {
+          "word": "think",
+          "prob": 0.0896
+        },
+        {
+          "word": "am",
+          "prob": 0.06841
+        },
+        {
+          "word": "shall",
+          "prob": 0.05679
+        },
+        {
+          "word": "know",
+          "prob": 0.05259
+        }
+      ],
+      "v3_top5_words": [
+        {
+          "word": "have",
+          "prob": 0.10211,
+          "prob_given_known": 0.10531
+        },
+        {
+          "word": "think",
+          "prob": 0.0896,
+          "prob_given_known": 0.09241
+        },
+        {
+          "word": "am",
+          "prob": 0.06841,
+          "prob_given_known": 0.07056
+        },
+        {
+          "word": "shall",
+          "prob": 0.05679,
+          "prob_given_known": 0.05857
+        },
+        {
+          "word": "know",
+          "prob": 0.05259,
+          "prob_given_known": 0.05424
+        }
+      ]
+    },
+    {
+      "prompt": "the old man spoke",
+      "all_words_in_vocab": true,
+      "v2_raw_match_count": 0,
+      "v2_vocab_match_count": 0,
+      "v2_crashed": true,
+      "v1_last_word": "spoke",
+      "v1_top5": [
+        {
+          "word": "and",
+          "prob": 0.18182
+        },
+        {
+          "word": "of",
+          "prob": 0.18182
+        },
+        {
+          "word": "to",
+          "prob": 0.09091
+        },
+        {
+          "word": "a",
+          "prob": 0.09091
+        },
+        {
+          "word": "he",
+          "prob": 0.09091
+        }
+      ],
+      "v3_crashed": false,
+      "v3_unk_prob": 0.03854,
+      "v3_top5_all": [
+        {
+          "word": "of",
+          "prob": 0.3073
+        },
+        {
+          "word": "and",
+          "prob": 0.1265
+        },
+        {
+          "word": "in",
+          "prob": 0.05741
+        },
+        {
+          "word": "which",
+          "prob": 0.04377
+        },
+        {
+          "word": "<unk>",
+          "prob": 0.03854
+        }
+      ],
+      "v3_top5_words": [
+        {
+          "word": "of",
+          "prob": 0.3073,
+          "prob_given_known": 0.31962
+        },
+        {
+          "word": "and",
+          "prob": 0.1265,
+          "prob_given_known": 0.13157
+        },
+        {
+          "word": "in",
+          "prob": 0.05741,
+          "prob_given_known": 0.05971
+        },
+        {
+          "word": "which",
+          "prob": 0.04377,
+          "prob_given_known": 0.04553
+        },
+        {
+          "word": "i",
+          "prob": 0.03284,
+          "prob_given_known": 0.03416
+        }
+      ]
+    },
+    {
+      "prompt": "we sat beside the",
+      "all_words_in_vocab": true,
+      "v2_raw_match_count": 0,
+      "v2_vocab_match_count": 0,
+      "v2_crashed": true,
+      "v1_last_word": "the",
+      "v1_top5": [
+        {
+          "word": "<unk>",
+          "prob": 0.22253
+        },
+        {
+          "word": "door",
+          "prob": 0.01422
+        },
+        {
+          "word": "other",
+          "prob": 0.014
+        },
+        {
+          "word": "matter",
+          "prob": 0.014
+        },
+        {
+          "word": "same",
+          "prob": 0.01012
+        }
+      ],
+      "v3_crashed": false,
+      "v3_unk_prob": 0.12844,
+      "v3_top5_all": [
+        {
+          "word": "<unk>",
+          "prob": 0.12844
+        },
+        {
+          "word": "room",
+          "prob": 0.03241
+        },
+        {
+          "word": "door",
+          "prob": 0.02347
+        },
+        {
+          "word": "same",
+          "prob": 0.02269
+        },
+        {
+          "word": "house",
+          "prob": 0.01041
+        }
+      ],
+      "v3_top5_words": [
+        {
+          "word": "room",
+          "prob": 0.03241,
+          "prob_given_known": 0.03719
+        },
+        {
+          "word": "door",
+          "prob": 0.02347,
+          "prob_given_known": 0.02693
+        },
+        {
+          "word": "same",
+          "prob": 0.02269,
+          "prob_given_known": 0.02604
+        },
+        {
+          "word": "house",
+          "prob": 0.01041,
+          "prob_given_known": 0.01195
+        },
+        {
+          "word": "whole",
+          "prob": 0.00901,
+          "prob_given_known": 0.01033
+        }
+      ]
+    },
+    {
+      "prompt": "holmes stepped into the",
+      "all_words_in_vocab": true,
+      "v2_raw_match_count": 0,
+      "v2_vocab_match_count": 0,
+      "v2_crashed": true,
+      "v1_last_word": "the",
+      "v1_top5": [
+        {
+          "word": "<unk>",
+          "prob": 0.22253
+        },
+        {
+          "word": "door",
+          "prob": 0.01422
+        },
+        {
+          "word": "other",
+          "prob": 0.014
+        },
+        {
+          "word": "matter",
+          "prob": 0.014
+        },
+        {
+          "word": "same",
+          "prob": 0.01012
+        }
+      ],
+      "v3_crashed": false,
+      "v3_unk_prob": 0.09663,
+      "v3_top5_all": [
+        {
+          "word": "<unk>",
+          "prob": 0.09663
+        },
+        {
+          "word": "room",
+          "prob": 0.08389
+        },
+        {
+          "word": "house",
+          "prob": 0.01695
+        },
+        {
+          "word": "same",
+          "prob": 0.01492
+        },
+        {
+          "word": "street",
+          "prob": 0.01405
+        }
+      ],
+      "v3_top5_words": [
+        {
+          "word": "room",
+          "prob": 0.08389,
+          "prob_given_known": 0.09286
+        },
+        {
+          "word": "house",
+          "prob": 0.01695,
+          "prob_given_known": 0.01877
+        },
+        {
+          "word": "same",
+          "prob": 0.01492,
+          "prob_given_known": 0.01652
+        },
+        {
+          "word": "street",
+          "prob": 0.01405,
+          "prob_given_known": 0.01556
+        },
+        {
+          "word": "door",
+          "prob": 0.01228,
+          "prob_given_known": 0.0136
+        }
+      ]
+    }
+  ]
+}
